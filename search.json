@@ -1,38 +1,10 @@
 [
   {
-    "objectID": "grants.html",
-    "href": "grants.html",
-    "title": "Grants",
-    "section": "",
-    "text": "Last updated 01 December 2026, 13:56 SAST · Amounts in South African Rand\nFunding in 2025\nR893K\n2 grants with funding that year\n\n\nFunding 2019–2025\nR30.1M\n\n\nAverage per year\nR4.3M\n2019–2025\n\n\nGrants active since 2019\n41\n19 grant holders · 9 without yearly amounts"
-  },
-  {
-    "objectID": "grants.html#funding-over-time",
-    "href": "grants.html#funding-over-time",
-    "title": "Grants",
-    "section": "Funding over time",
-    "text": "Funding over time\nYearly totals come from the yearly amount columns in the grants sheet. 9 grants have no yearly amounts recorded yet, so they are not included here; recent years will rise as those are filled in.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow the numbers"
-  },
-  {
-    "objectID": "grants.html#grant-holders",
-    "href": "grants.html#grant-holders",
-    "title": "Grants",
-    "section": "Grant holders",
-    "text": "Grant holders"
-  },
-  {
-    "objectID": "grants.html#all-grants",
-    "href": "grants.html#all-grants",
-    "title": "Grants",
-    "section": "All grants",
-    "text": "All grants\n\n\n\nDownload CSV"
-  },
-  {
     "objectID": "network.html",
     "href": "network.html",
     "title": "Network",
     "section": "",
-    "text": "Last updated 01 December 2026, 13:56 SAST\nPeople on the map\n235\n173 in SEEC records\n\n\nConnections\n499\n254 supervision · 201 co-author · 44 grant\n\n\nStudents with supervisors in both departments\n9%\n11 of 125 students · SEEC supervisors only\n\n\nClusters\n7\ngroups of people who often work together"
+    "text": "Last updated 03 December 2026, 05:34 SAST\nPeople on the map\n260\n192 in SEEC records\n\n\nConnections\n552\n294 supervision · 201 co-author · 57 grant\n\n\nStudents with supervisors in both departments\n8%\n11 of 144 students · SEEC supervisors only\n\n\nClusters\n7\ngroups of people who often work together"
   },
   {
     "objectID": "network.html#most-connected-people",
@@ -40,48 +12,6 @@
     "title": "Network",
     "section": "Most connected people",
     "text": "Most connected people\n\n\n\nDownload CSV\n\n\n\n\n\n\nNames are matched across the sheets on surname and first initial (so “Altwegg R” and “Res Altwegg” are one person), with manual corrections in data/name_aliases.csv. Clusters are found automatically from who works with whom and are named after their best-connected member. People outside SEEC are co-supervisors and co-authors who are not in the SEEC team, student or alumni lists."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "SEEC at a glance",
-    "section": "",
-    "text": "Last updated 01 December 2026, 13:54 SAST\nRegistered students\n37\n20 doctoral\n\n\nGraduates in 2025\n5\n93 degrees completed to date\n\n\nPublications in 2025\n37\n34 so far in 2026\n\n\nGrant funding in 2025\nR893K\nSouth African Rand\n\n\nTeam\n35\n16 core · 18 affiliates"
-  },
-  {
-    "objectID": "index.html#trends",
-    "href": "index.html#trends",
-    "title": "SEEC at a glance",
-    "section": "Trends",
-    "text": "Trends"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Last updated 01 December 2026, 13:54 SAST\nPublications in 2025\n37\n-20% vs 2024\n\n\n2026 so far\n34\n\n\nPublications to date\n493\n2014–2026\n\n\nJournals\n213\ndistinct journals published in\n\n\nMedian authors per paper\n5\na measure of collaboration"
-  },
-  {
-    "objectID": "publications.html#output-over-time",
-    "href": "publications.html#output-over-time",
-    "title": "Publications",
-    "section": "Output over time",
-    "text": "Output over time\n\n\n\n\n\n\n\n\n\n\n\nShow the numbers"
-  },
-  {
-    "objectID": "publications.html#where-seec-publishes",
-    "href": "publications.html#where-seec-publishes",
-    "title": "Publications",
-    "section": "Where SEEC publishes",
-    "text": "Where SEEC publishes"
-  },
-  {
-    "objectID": "publications.html#all-publications",
-    "href": "publications.html#all-publications",
-    "title": "Publications",
-    "section": "All publications",
-    "text": "All publications\n\n\n\nDownload CSV"
   },
   {
     "objectID": "events.html",
@@ -123,14 +53,56 @@
     "href": "team.html",
     "title": "Team",
     "section": "",
-    "text": "Last updated 01 December 2026, 13:54 SAST\n\n\n\n\n\nTeam members\n35\n\n\nLeadership team\n6\n\n\nCore members\n10\n4 postdocs\n\n\nAffiliates\n18\n12 Honorary Research Associates\n\n\nDepartments & organisations\n13\n\n\n\n\n\nCurrent team\n\n\n\nDownload CSV\n\n\n\n\n\n\n\nLeadership team\nDirectors: the directors are in charge of overall leadership of SEEC; i.e. to give the group strategic direction. The directors will make sure that the leadership team works together effectively to further SEEC’s interest. The directors represent SEEC in dealings with the university, outside partners and in research collaborations (even though the latter can be delegated in cases, e.g. if a specific collaboration is led by a different SEEC member). The directors also look after any leadership matter that may come up and that is not specifically part of any of the other portfolios.\nResearch and students (Head of Research): this portfolio assumes responsibility for SEEC’s support structures for research and postgraduate students. The person heading up this portfolio will give it strategic direction by keeping an eye on whether the structures are still fulfilling their purpose and revise or add new structures that help SEEC carry out research and train students successfully. At the moment, these structures include research meetings, writing retreats, and the annual SEEC symposium. The person heading up this portfolio also ensures that the student list is up-to-date. A need at the moment is to develop guidelines that help students complete on time and to minimize the time they (and their supervisors) spend on admin, e.g. develop a template for the annual MOU/PPA process, a pack with detailed info on how to navigate registration, funding, hand-in, animal ethics, research ethics, data management plans, effective literature search, etc.\nOutreach (Head of Outreach): the Outreach portfolio is responsible for growing SEEC’s visibility and profile. The person heading up this portfolio will give it strategic direction by keeping an eye on whether the structures are still fulfilling their purpose and revise or add new structures that help growing SEEC’s visibility and profile. At the moment, these structures include the stats course, the web site / social media accounts, the toolbox seminars, the noticeboard and corridor around the SEEC offices and other marketing initiatives (e.g. pamphlet, banner, etc.). A need at the moment is to refresh the publications on the notice board and to think about how we could better use the walls of our corridors to mark SEEC’s presence there (posters, SEEC logo on wall, etc.).\nFundraising / grants (Head of Fundraising): there is a need for more strategic thinking about funding for SEEC’s core functions. In addition, this portfolio puts in place and maintains structures that help SEEC members find funding opportunities and submit successful grant applications for projects.\nOperations (Head of Operations): this portfolio could be split between an academic and a part-time (say 20%) administrator, or – if we can raise the necessary funding and find the right person – be covered by a part-time (50% or even more) administrator. Tasks include: organise meetings and take minutes, practical side of reporting (including setting up reporting templates for annual reports), look after SEEC offices (6.74 and 6.75), HR admin, organise stats course, admin support to students, organise SEEC symposium, organise social events, finance admin, practical support for proposal writing.\n\n\nAffiliations\nThe SEEC leadership team decided to present our members in three groups: leadership team, rest of the core team and affiliates. We used the below guidelines on what is expected of the different categories of affiliation to decide who should be a core member vs affiliate. This was circulated to the all SEEC members for feedback and adjusted on the website accordingly. The current team and their affiliations are listed in the table at the top of this page.\nSEEC Academics and Postdoctoral Fellows (Core Team)\n\nThese are people who view the success of SEEC and their own academic success as being connected to some degree.\nThey attend the monthly SEEC staff meetings as this is where the direction of SEEC is developed.\nTake a leadership role or assist with the organising of the various facets of SEEC e.g. Stats Toolbox, research seminars.\nMake an effort to contribute to raising funds to support SEEC core activities and shared resources.\nBenefit from shared SEEC resources (admin support, computers, office space).\nContribute ideas when called upon to do so.\nAttend the annual SEEC Student symposium if at all possible.\nMake every reasonable effort to attend research meetings.\nList SEEC as an affiliation on any papers written or presentations given.\nContribute to the SEEC annual report.\nActively collaborate with other SEEC members.\nIf not based at a South African University, SEEC core members need to be Honorary Research Associates.\nAre on the seec-staff-l mailing list.\n\nSEEC Postgraduates\n\nThese are students whose research project and interests fall within the parameters of Statistics in Ecology, Environment and Conservation and whose supervisor is supportive of the connection to the group. They have a (co)supervisor who is part of the core group or an Affiliated Academic.\nPresent at least two talks each year. One will be at the annual SEEC symposium and the other will be at the research meetings held at three-weekly intervals.\nAttend the annual SEEC Student symposium.\nAttend all research meetings (arrangements can be made for SEEC students who are not based in Cape Town).\nList SEEC as an affiliation on any papers written or presentations given.\nAre on the seec-all-l mailing list.\n\nSEEC Affiliated Academic\n\nThese academics are SEEC members but not willing or able to contribute to the same degree as a core team member, either because of commitments with other research groups or because their area of interest only overlaps partly with SEEC’s vision.\nAdd their SEEC affiliation to their publications where appropriate.\nWilling to work with the group, contribute to meetings and joint projects, bring opportunities to the attention of the group and promote the group in conversations if the opportunity arises.\nCan benefit from shared SEEC resources if they contribute funding.\nPostgraduate students of affiliated academics can be SEEC postgraduate students.\nCan be SEEC Honorary Research Associates if not based at a South African university.\nAttend the SEEC student symposium and research meetings if possible.\nAre on the seec-staff-l mailing list.\n\nSEEC Undergraduates\n\nUndergraduate students who are interested in the work we do at SEEC.\nThey can be involved in research projects.\nThey are encouraged to participate in the Research Meetings and to attend the student symposium.\nThey can be mentored by SEEC Postgraduates or academics.\nAre on the seec-all-l mailing list.\n\nSEEC Advisory Board\n\nAttend and give inputs at board meetings.\nGive inputs and advice when called upon.\nAre being updated about SEEC activities through the annual report and at meetings.\n\nSEEC Partners\n\nAcademics or scientists working at a university or research organisation who collaborate with the SEEC core team, be it as co-supervisors, or collaborators on projects and funding applications.\nThese academics are not formally part of the SEEC team and are not expected to list SEEC as an affiliation on papers and presentations.\nCan be consulted for inputs on SEEC strategy or projects.\nCan be on the the seec-friends-l mailing list.\n\nSEEC Friends\n\nAnyone who is interested in what we do and would like to be informed of seminars (Stats Toolbox) and courses.\nThere is no obligation or commitment either on part of SEEC or the Friends.\nAre on the seec-friends-l mailing list or keep themselves in the loop through the SEEC facebook page, twitter or web site."
+    "text": "Last updated 03 December 2026, 05:32 SAST\n\n\n\n\n\nTeam members\n36\n\n\nLeadership team\n6\n\n\nCore members\n12\n6 postdocs\n\n\nAffiliates\n18\n12 Honorary Research Associates\n\n\nDepartments & organisations\n13\n\n\n\n\n\nCurrent team\n\n\n\nDownload CSV\n\n\n\n\n\n\n\nLeadership team\nDirectors: the directors are in charge of overall leadership of SEEC; i.e. to give the group strategic direction. The directors will make sure that the leadership team works together effectively to further SEEC’s interest. The directors represent SEEC in dealings with the university, outside partners and in research collaborations (even though the latter can be delegated in cases, e.g. if a specific collaboration is led by a different SEEC member). The directors also look after any leadership matter that may come up and that is not specifically part of any of the other portfolios.\nResearch and students (Head of Research): this portfolio assumes responsibility for SEEC’s support structures for research and postgraduate students. The person heading up this portfolio will give it strategic direction by keeping an eye on whether the structures are still fulfilling their purpose and revise or add new structures that help SEEC carry out research and train students successfully. At the moment, these structures include research meetings, writing retreats, and the annual SEEC symposium. The person heading up this portfolio also ensures that the student list is up-to-date. A need at the moment is to develop guidelines that help students complete on time and to minimize the time they (and their supervisors) spend on admin, e.g. develop a template for the annual MOU/PPA process, a pack with detailed info on how to navigate registration, funding, hand-in, animal ethics, research ethics, data management plans, effective literature search, etc.\nOutreach (Head of Outreach): the Outreach portfolio is responsible for growing SEEC’s visibility and profile. The person heading up this portfolio will give it strategic direction by keeping an eye on whether the structures are still fulfilling their purpose and revise or add new structures that help growing SEEC’s visibility and profile. At the moment, these structures include the stats course, the web site / social media accounts, the toolbox seminars, the noticeboard and corridor around the SEEC offices and other marketing initiatives (e.g. pamphlet, banner, etc.). A need at the moment is to refresh the publications on the notice board and to think about how we could better use the walls of our corridors to mark SEEC’s presence there (posters, SEEC logo on wall, etc.).\nFundraising / grants (Head of Fundraising): there is a need for more strategic thinking about funding for SEEC’s core functions. In addition, this portfolio puts in place and maintains structures that help SEEC members find funding opportunities and submit successful grant applications for projects.\nOperations (Head of Operations): this portfolio could be split between an academic and a part-time (say 20%) administrator, or – if we can raise the necessary funding and find the right person – be covered by a part-time (50% or even more) administrator. Tasks include: organise meetings and take minutes, practical side of reporting (including setting up reporting templates for annual reports), look after SEEC offices (6.74 and 6.75), HR admin, organise stats course, admin support to students, organise SEEC symposium, organise social events, finance admin, practical support for proposal writing.\n\n\nAffiliations\nThe SEEC leadership team decided to present our members in three groups: leadership team, rest of the core team and affiliates. We used the below guidelines on what is expected of the different categories of affiliation to decide who should be a core member vs affiliate. This was circulated to the all SEEC members for feedback and adjusted on the website accordingly. The current team and their affiliations are listed in the table at the top of this page.\nSEEC Academics and Postdoctoral Fellows (Core Team)\n\nThese are people who view the success of SEEC and their own academic success as being connected to some degree.\nThey attend the monthly SEEC staff meetings as this is where the direction of SEEC is developed.\nTake a leadership role or assist with the organising of the various facets of SEEC e.g. Stats Toolbox, research seminars.\nMake an effort to contribute to raising funds to support SEEC core activities and shared resources.\nBenefit from shared SEEC resources (admin support, computers, office space).\nContribute ideas when called upon to do so.\nAttend the annual SEEC Student symposium if at all possible.\nMake every reasonable effort to attend research meetings.\nList SEEC as an affiliation on any papers written or presentations given.\nContribute to the SEEC annual report.\nActively collaborate with other SEEC members.\nIf not based at a South African University, SEEC core members need to be Honorary Research Associates.\nAre on the seec-staff-l mailing list.\n\nSEEC Postgraduates\n\nThese are students whose research project and interests fall within the parameters of Statistics in Ecology, Environment and Conservation and whose supervisor is supportive of the connection to the group. They have a (co)supervisor who is part of the core group or an Affiliated Academic.\nPresent at least two talks each year. One will be at the annual SEEC symposium and the other will be at the research meetings held at three-weekly intervals.\nAttend the annual SEEC Student symposium.\nAttend all research meetings (arrangements can be made for SEEC students who are not based in Cape Town).\nList SEEC as an affiliation on any papers written or presentations given.\nAre on the seec-all-l mailing list.\n\nSEEC Affiliated Academic\n\nThese academics are SEEC members but not willing or able to contribute to the same degree as a core team member, either because of commitments with other research groups or because their area of interest only overlaps partly with SEEC’s vision.\nAdd their SEEC affiliation to their publications where appropriate.\nWilling to work with the group, contribute to meetings and joint projects, bring opportunities to the attention of the group and promote the group in conversations if the opportunity arises.\nCan benefit from shared SEEC resources if they contribute funding.\nPostgraduate students of affiliated academics can be SEEC postgraduate students.\nCan be SEEC Honorary Research Associates if not based at a South African university.\nAttend the SEEC student symposium and research meetings if possible.\nAre on the seec-staff-l mailing list.\n\nSEEC Undergraduates\n\nUndergraduate students who are interested in the work we do at SEEC.\nThey can be involved in research projects.\nThey are encouraged to participate in the Research Meetings and to attend the student symposium.\nThey can be mentored by SEEC Postgraduates or academics.\nAre on the seec-all-l mailing list.\n\nSEEC Advisory Board\n\nAttend and give inputs at board meetings.\nGive inputs and advice when called upon.\nAre being updated about SEEC activities through the annual report and at meetings.\n\nSEEC Partners\n\nAcademics or scientists working at a university or research organisation who collaborate with the SEEC core team, be it as co-supervisors, or collaborators on projects and funding applications.\nThese academics are not formally part of the SEEC team and are not expected to list SEEC as an affiliation on papers and presentations.\nCan be consulted for inputs on SEEC strategy or projects.\nCan be on the the seec-friends-l mailing list.\n\nSEEC Friends\n\nAnyone who is interested in what we do and would like to be informed of seminars (Stats Toolbox) and courses.\nThere is no obligation or commitment either on part of SEEC or the Friends.\nAre on the seec-friends-l mailing list or keep themselves in the loop through the SEEC facebook page, twitter or web site."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Last updated 03 December 2026, 05:32 SAST\nPublications in 2025\n37\n-20% vs 2024\n\n\n2026 so far\n34\n\n\nPublications to date\n493\n2014–2026\n\n\nJournals\n214\ndistinct journals published in\n\n\nMedian authors per paper\n5\na measure of collaboration"
+  },
+  {
+    "objectID": "publications.html#output-over-time",
+    "href": "publications.html#output-over-time",
+    "title": "Publications",
+    "section": "Output over time",
+    "text": "Output over time\n\n\n\n\n\n\n\n\n\n\n\nShow the numbers"
+  },
+  {
+    "objectID": "publications.html#where-seec-publishes",
+    "href": "publications.html#where-seec-publishes",
+    "title": "Publications",
+    "section": "Where SEEC publishes",
+    "text": "Where SEEC publishes"
+  },
+  {
+    "objectID": "publications.html#all-publications",
+    "href": "publications.html#all-publications",
+    "title": "Publications",
+    "section": "All publications",
+    "text": "All publications\n\n\n\nDownload CSV"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "SEEC at a glance",
+    "section": "",
+    "text": "Last updated 03 December 2026, 05:32 SAST\nRegistered students\n37\n21 doctoral\n\n\nGraduates in 2025\n12\n113 degrees completed to date\n\n\nPublications in 2025\n37\n34 so far in 2026\n\n\nGrant funding in 2026\nR650K\nSouth African Rand\n\n\nTeam\n36\n18 core · 18 affiliates"
+  },
+  {
+    "objectID": "index.html#trends",
+    "href": "index.html#trends",
+    "title": "SEEC at a glance",
+    "section": "Trends",
+    "text": "Trends"
   },
   {
     "objectID": "students.html",
     "href": "students.html",
     "title": "Students",
     "section": "",
-    "text": "Last updated 01 December 2026, 13:56 SAST\nRegistered students\n37\n20 doctoral · 14 Masters\n\n\nGraduates in 2025\n5\n7 so far in 2026\n\n\nDegrees completed\n93\nsince 2014 · 92 people\n\n\nMedian time to PhD\n5 years\nfrom first registration\n\n\nPostdocs\n8\n2 started in 2026"
+    "text": "Last updated 03 December 2026, 05:32 SAST\nRegistered students\n37\n21 doctoral · 15 Masters\n\n\nGraduates in 2025\n12\n10 so far in 2026\n\n\nDegrees completed\n113\nsince 2014 · 111 people\n\n\nMedian time to PhD\n5 years\nfrom first registration\n\n\nPostdocs\n8\n2 started in 2026"
   },
   {
     "objectID": "students.html#student-body-over-time",
@@ -166,5 +138,33 @@
     "title": "Students",
     "section": "All students",
     "text": "All students\n\nCurrent studentsPast students\n\n\n\n\n\nDownload CSV\n\n\n\n\n\n\n\n\n\n\nDownload CSV"
+  },
+  {
+    "objectID": "grants.html",
+    "href": "grants.html",
+    "title": "Grants",
+    "section": "",
+    "text": "Last updated 03 December 2026, 05:32 SAST · Amounts in South African Rand\nFunding in 2026\nR650K\n2 grants with funding that year\n\n\nFunding 2019–2026\nR30.8M\n\n\nAverage per year\nR3.9M\n2019–2026\n\n\nGrants active since 2019\n44\n21 grant holders · 9 without yearly amounts"
+  },
+  {
+    "objectID": "grants.html#funding-over-time",
+    "href": "grants.html#funding-over-time",
+    "title": "Grants",
+    "section": "Funding over time",
+    "text": "Funding over time\nYearly totals come from the yearly amount columns in the grants sheet. 9 grants have no yearly amounts recorded yet, so they are not included here; recent years will rise as those are filled in.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nShow the numbers"
+  },
+  {
+    "objectID": "grants.html#grant-holders",
+    "href": "grants.html#grant-holders",
+    "title": "Grants",
+    "section": "Grant holders",
+    "text": "Grant holders"
+  },
+  {
+    "objectID": "grants.html#all-grants",
+    "href": "grants.html#all-grants",
+    "title": "Grants",
+    "section": "All grants",
+    "text": "All grants\n\n\n\nDownload CSV"
   }
 ]
